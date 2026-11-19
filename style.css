@@ -13,23 +13,29 @@ img {
 }
 
 
-/* phone */
 body {
-  background-color: #e4e7ec;
+  background-color: #4c6859;
 }
 
 
 
 h1 {
   font-family: "SF Distant Galaxy";
+  display:flex;
+  justify-content: center;
+}
+.grogu {
+
+display:flex;
+justify-content: center;
+
 }
 
 
 
-/* computer */
-@media screen and (min-width: 600px) {
 
-
-
+.YODA {
+ display:flex;
+ justify-content:center;
 }
 
