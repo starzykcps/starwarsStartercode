@@ -39,3 +39,9 @@ justify-content: center;
  justify-content:center;
 }
 
+@media (min-width: 400px) {
+  body {
+    background-color: rgb(169, 250, 144);
+
+    
+  }
